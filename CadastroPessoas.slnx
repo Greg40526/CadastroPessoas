@@ -2,5 +2,5 @@
   <Folder Name="/Itens de Solução/">
     <File Path=".gitignore" />
   </Folder>
-  <Project Path="CadastroPessoas/CadastroPessoas.csproj" />
+  <Project Path="CadastroPessoas/CadastroPessoas.csproj" Id="09721c6b-f5eb-4a63-91bd-f0c2b33efe03" />
 </Solution>
