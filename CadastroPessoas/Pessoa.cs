@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 
 namespace CadastroPessoas
 {
@@ -12,7 +12,7 @@ namespace CadastroPessoas
         public Pessoa(string nome, int idade)
         {
             this.nome = nome;
-            this.idade = idade;
+            Idade = idade;
         }
 
         // Método Get para consultar o nome
@@ -27,23 +27,27 @@ namespace CadastroPessoas
             nome = novoNome;
         }
 
-        // Método Get para consultar a idade
-        public int GetIdade()
+        // Propriedade completa para consultar e alterar a idade
+        public int Idade
         {
-            return idade;
-        }
-
-        // Método Set para alterar a idade
-        public void SetIdade(int novaIdade)
-        {
-            idade = novaIdade;
+            get
+            {
+                return idade;
+            }
+            set
+            {
+                if (value >= 0)
+                {
+                    idade = value;
+                }
+            }
         }
 
         // Método para apresentar os dados
         public void Apresentar()
         {
             Console.WriteLine("Nome: " + GetNome());
-            Console.WriteLine("Idade: " + GetIdade());
+            Console.WriteLine("Idade: " + Idade);
         }
     }
 }

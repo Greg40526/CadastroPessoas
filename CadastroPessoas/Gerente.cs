@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 
 namespace CadastroPessoas
 {
@@ -18,7 +18,7 @@ namespace CadastroPessoas
 
         public void ExibirDadosGerente()
         {
-            Console.WriteLine("Departamento: " + GetNome());
+            Console.WriteLine("Departamento: " + Departamento);
             ExibirDadosFuncionario();
         }
     }
